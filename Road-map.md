@@ -47,7 +47,7 @@ Note that some of these things could be added without the a refactor.
 ### Other/misc functionality
 
 * Error on use of tag that doesn't match any options
-* Autocomplete for path flag
+* ~~Autocomplete for path flag~~
 * Interactive init command
 * GUI config editor web tool
 * `deploy-folder` config option to allow deploying a sub directory of a project instead of the git root
