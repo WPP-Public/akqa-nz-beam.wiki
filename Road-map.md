@@ -31,11 +31,13 @@ The current on-going work on Beam is a clean up of the internals in the branch `
 
 * Rename DeploymentProvider to Transport
 * Move command running from Beam to Transport
+* Change `.beamlog` file to use JSON; document schema
 
 ### Functionality additions
 
 Note that some of these things could be added without the a refactor.
 
+* Include `git describe` output in beam log
 * Allow notification of a url on deploy
 * Respect or remove no-interaction option (and other Symfony console default options)
 * #44 - send .beamlog to server when using path mode
@@ -43,6 +45,7 @@ Note that some of these things could be added without the a refactor.
 * #14 - place source/target info after file list if the list was excessively large
 * Allow rolling back to commits on the same branch for locked targets
 * Add variable replacements to config processing (eg. `%%target_name%%` becomes `live`)
+* Allow deploying to multiple servers from the same prepared location (+ simultaneously would be nice)
 
 ### Other/misc functionality
 
