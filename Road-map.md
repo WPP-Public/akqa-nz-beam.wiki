@@ -30,13 +30,17 @@ The current on-going work on Beam is a clean up of the internals in the branch `
 ### Restructuring
 
 * Rename DeploymentProvider to Transport
-* Move command running from Beam to Transport
-* Change `.beamlog` file to use JSON; document schema
+* Split individual responsibilities from `Beam` into classes that can be used concurrently:
+  * running a shell command
+  * deploying files to a target
+  * handling display output
+* Look at using library like react-php to make it easier to write async functionality
 
 ### Functionality additions
 
 Note that some of these things could be added without the a refactor.
 
+* Change `.beamlog` file to use JSON; document schema
 * Include `git describe` output in beam log
 * Allow notification of a url on deploy
 * Respect or remove no-interaction option (and other Symfony console default options)
@@ -44,7 +48,7 @@ Note that some of these things could be added without the a refactor.
 * #30 - command to view the status of a server
 * #14 - place source/target info after file list if the list was excessively large
 * Allow rolling back to commits on the same branch for locked targets
-* Add variable replacements to config processing (eg. `%%target_name%%` becomes `live`)
+* [X] ~~Add variable replacements to config processing (eg. `%%target_name%%` becomes `live`)~~
 * Allow deploying to multiple servers from the same prepared location (+ simultaneously would be nice)
 
 ### Other/misc functionality
